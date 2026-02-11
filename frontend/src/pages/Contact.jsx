@@ -42,7 +42,7 @@ const Contact = () => {
     setIsSubmitting(true);
 
     // ===== YOUR WHATSAPP NUMBER =====
-    const phoneNumber = "918810319452";
+    const phoneNumber = "919560039943";
 
     const message =
 `Hello S2U Enterprises,
