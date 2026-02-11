@@ -104,6 +104,7 @@ export const projects = [
     year: "Live",
     scope: ["MRI Interior", "CT Room Setup", "Infrastructure Work", "Equipment Installation"]
   },
+  
   {
     id: 5,
     title: "Neo Hospital Noida",
@@ -133,6 +134,16 @@ export const projects = [
     image: "/images/Karkinos.jpg.jpeg",
     year: "2026",
     scope: ["Infrastructure Upgrade", "Electrical Systems", "HVAC Installation", "Project Completion"]
+  },
+   {
+    id: 7,
+    title: "SSKM-Kolkata",
+    client: "SSKM-Kolkata",
+    category: "MRI-Interior ",
+    description: "Complete Interior project for MRI Diagnostic Room",
+    image: "/images/SSKM.jpeg",
+    year: "2025",
+    scope: ["MRI Room"]
   }
 ];
 
