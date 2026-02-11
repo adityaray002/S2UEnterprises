@@ -8,11 +8,16 @@ import Services from "@/pages/Services";
 import Projects from "@/pages/Projects";
 import Contact from "@/pages/Contact";
 import { Toaster } from "@/components/ui/sonner";
+import useScrollToTop from "./hooks/useScrollToTop";
 
 function App() {
   return (
-    <div className="App">
-      <BrowserRouter>
+    <BrowserRouter>
+
+      {/* 👇 MOVE HOOK HERE */}
+      <ScrollHandler />
+
+      <div className="App">
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
@@ -23,9 +28,17 @@ function App() {
         </Routes>
         <Footer />
         <Toaster position="top-right" richColors />
-      </BrowserRouter>
-    </div>
+      </div>
+
+    </BrowserRouter>
   );
 }
 
 export default App;
+
+
+// 👇 Small wrapper component INSIDE router
+function ScrollHandler() {
+  useScrollToTop();
+  return null;
+}
