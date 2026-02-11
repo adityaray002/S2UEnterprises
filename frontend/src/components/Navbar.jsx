@@ -55,9 +55,11 @@ const Navbar = () => {
           <div className="flex justify-between items-center h-20">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3">
-              <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-slate-700 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">S2U</span>
-              </div>
+              <img 
+                src="/images/logo.png" 
+                alt="S2U Enterprises Logo" 
+                className="w-14 h-14 object-contain"
+              />
               <div>
                 <h1 className="text-xl font-bold text-slate-800">S2U ENTERPRISES</h1>
                 <p className="text-xs text-slate-600">Medical Infrastructure Experts</p>

@@ -14,9 +14,11 @@ const Footer = () => {
           {/* Company Info */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-slate-700 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">S2U</span>
-              </div>
+              <img 
+                src="/images/logo.png" 
+                alt="S2U Enterprises Logo" 
+                className="w-14 h-14 object-contain"
+              />
               <div>
                 <h3 className="text-white font-bold text-lg">S2U ENTERPRISES</h3>
                 <p className="text-xs text-slate-400">Medical Infrastructure</p>

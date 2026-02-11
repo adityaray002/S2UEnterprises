@@ -122,28 +122,43 @@ const Home = () => {
             <Badge className="mb-4 bg-blue-50 text-blue-600 border-blue-200">Our Services</Badge>
             <h2 className="text-4xl font-bold text-slate-900 mb-4">Comprehensive Solutions</h2>
             <p className="text-slate-600 max-w-2xl mx-auto">
-              From medical infrastructure to electrical systems, we provide end-to-end solutions tailored to your needs.
+              Professional services for medical infrastructure, electrical systems, and turnkey projects
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((service) => {
               const IconComponent = Icons[service.icon];
               return (
-                <Card key={service.id} className="group hover:shadow-xl transition-all duration-300 border-slate-200 hover:border-blue-300">
-                  <CardContent className="p-6">
-                    <div className="w-14 h-14 rounded-lg bg-blue-600 text-white flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                      <IconComponent size={28} />
+                <Card key={service.id} className="overflow-hidden border-slate-200 hover:shadow-lg transition-shadow">
+                  <div className="relative h-48">
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      className="w-full h-full object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent"></div>
+                    <div className="absolute bottom-4 left-4">
+                      <div className="w-12 h-12 rounded-lg bg-blue-600 text-white flex items-center justify-center mb-2">
+                        <IconComponent size={24} />
+                      </div>
                     </div>
+                  </div>
+                  <CardContent className="p-6">
                     <h3 className="text-xl font-bold text-slate-900 mb-3">{service.title}</h3>
-                    <p className="text-slate-600 mb-4 leading-relaxed">{service.description}</p>
-                    <ul className="space-y-2">
+                    <p className="text-slate-600 mb-4 text-sm leading-relaxed">{service.description}</p>
+                    <ul className="space-y-2 mb-4">
                       {service.features.slice(0, 3).map((feature, idx) => (
                         <li key={idx} className="flex items-center gap-2 text-sm text-slate-600">
-                          <CheckCircle size={16} className="text-blue-600 flex-shrink-0" />
+                          <CheckCircle size={14} className="text-blue-600 flex-shrink-0" />
                           {feature}
                         </li>
                       ))}
                     </ul>
+                    <Link to="/contact">
+                      <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white">
+                        Request Service
+                      </Button>
+                    </Link>
                   </CardContent>
                 </Card>
               );
@@ -151,7 +166,7 @@ const Home = () => {
           </div>
           <div className="text-center mt-12">
             <Link to="/services">
-              <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white">
+              <Button size="lg" variant="outline" className="border-slate-300 text-slate-700 hover:border-blue-600 hover:text-blue-600">
                 View All Services <ArrowRight className="ml-2" size={18} />
               </Button>
             </Link>
