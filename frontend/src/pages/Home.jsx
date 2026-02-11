@@ -23,12 +23,13 @@ const Home = () => {
         
         <div className="container mx-auto px-4 z-10">
           <div className="max-w-3xl">
-            <Badge className="mb-4 bg-blue-600 text-white border-0">Medical Infrastructure Experts</Badge>
+            <Badge className="mb-4 bg-blue-600 text-white border-0">Medical Services Experts</Badge>
             <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
-              Building Excellence in <span className="text-blue-400">Medical Infrastructure</span>
+              Building Excellence in <span className="text-blue-400">Medical Services</span>
             </h1>
             <p className="text-xl text-slate-200 mb-8 leading-relaxed">
-              Specialized solutions for medical facilities, electrical systems, and turnkey projects with over a decade of expertise and commitment to quality.
+              Specialized solutions for  setting up MRI, CT, PET CT, Cathlab Room, providing Electrical Wiring,
+Distribution Panel, Plumbing and HVAC systems and Civil and Turnkey projects with over a decade of expertise and commitment to quality.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link to="/contact">
@@ -83,7 +84,7 @@ const Home = () => {
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-3 text-slate-700">
                   <CheckCircle className="text-blue-600 flex-shrink-0" size={20} />
-                  <span>Specialized expertise in MRI, CT scan rooms, and CathLabs</span>
+                  <span>Specialized expertise in installation of MRI, CT scan rooms, PET-CT and CathLabs</span>
                 </li>
                 <li className="flex items-center gap-3 text-slate-700">
                   <CheckCircle className="text-blue-600 flex-shrink-0" size={20} />
@@ -92,6 +93,10 @@ const Home = () => {
                 <li className="flex items-center gap-3 text-slate-700">
                   <CheckCircle className="text-blue-600 flex-shrink-0" size={20} />
                   <span>Commitment to quality standards and ethical practices</span>
+                </li>
+                <li className="flex items-center gap-3 text-slate-700">
+                  <CheckCircle className="text-blue-600 flex-shrink-0" size={20} />
+                  <span>24-72 hr report time for outside delhi.</span>
                 </li>
               </ul>
               <Link to="/about">

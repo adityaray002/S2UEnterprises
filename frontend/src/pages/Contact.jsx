@@ -9,12 +9,9 @@ import { Label } from '../components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../components/ui/select';
 import { companyInfo, services } from '../data/mock';
 import { toast } from 'sonner';
-import axios from 'axios';
-
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
 
 const Contact = () => {
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -22,6 +19,7 @@ const Contact = () => {
     service: '',
     message: ''
   });
+
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleChange = (e) => {
@@ -38,30 +36,46 @@ const Contact = () => {
     });
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
+
     setIsSubmitting(true);
-    
-    try {
-      const response = await axios.post(`${API}/contact`, formData);
-      
-      if (response.data.success) {
-        toast.success('Quote request submitted successfully! We will contact you soon.');
-        setFormData({
-          name: '',
-          email: '',
-          phone: '',
-          service: '',
-          message: ''
-        });
-      }
-    } catch (error) {
-      console.error('Error submitting form:', error);
-      toast.error('Failed to submit form. Please try again or call us directly.');
-    } finally {
-      setIsSubmitting(false);
-    }
+
+    // ===== YOUR WHATSAPP NUMBER =====
+    const phoneNumber = "918810319452";
+
+    const message =
+`Hello S2U Enterprises,
+
+New Quote Request:
+
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Service: ${formData.service}
+
+Project Details:
+${formData.message}
+`;
+
+    const whatsappURL =
+      `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+
+    window.open(whatsappURL, "_blank");
+
+    toast.success("Redirecting to WhatsApp with your details");
+
+    setFormData({
+      name: '',
+      email: '',
+      phone: '',
+      service: '',
+      message: ''
+    });
+
+    setIsSubmitting(false);
   };
+
 
   return (
     <div className="min-h-screen">
@@ -266,7 +280,7 @@ const Contact = () => {
                       <div>
                         <h3 className="font-semibold text-slate-900 mb-1">Phone</h3>
                         <p className="text-slate-600 text-sm">{companyInfo.phone}</p>
-                        <p className="text-slate-500 text-xs mt-1">Fax: {companyInfo.fax}</p>
+                        <p className="text-slate-600 text-sm">85950 77979</p>
                       </div>
                     </div>
                     

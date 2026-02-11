@@ -21,11 +21,11 @@ const Footer = () => {
               />
               <div>
                 <h3 className="text-white font-bold text-lg">S2U ENTERPRISES</h3>
-                <p className="text-xs text-slate-400">Medical Infrastructure</p>
+                <p className="text-xs text-slate-400">Leading Service Provider</p>
               </div>
             </div>
             <p className="text-sm leading-relaxed">
-              Leading provider of medical infrastructure, electrical, and turnkey solutions with a commitment to excellence and customer satisfaction.
+              Leading service provider of medical equipment, electrical, and turnkey solutions with a commitment to excellence and customer satisfaction.
             </p>
             <div className="flex gap-3">
               <a href="#" className="w-9 h-9 rounded-lg bg-slate-800 hover:bg-blue-600 flex items-center justify-center transition-colors">
@@ -66,7 +66,6 @@ const Footer = () => {
           <div>
             <h4 className="text-white font-semibold text-lg mb-4">Our Services</h4>
             <ul className="space-y-2">
-              <li className="text-sm hover:text-blue-400 transition-colors cursor-pointer">Medical Infrastructure</li>
               <li className="text-sm hover:text-blue-400 transition-colors cursor-pointer">Electrical Services</li>
               <li className="text-sm hover:text-blue-400 transition-colors cursor-pointer">HVAC Systems</li>
               <li className="text-sm hover:text-blue-400 transition-colors cursor-pointer">Turnkey Projects</li>

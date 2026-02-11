@@ -62,7 +62,7 @@ const Navbar = () => {
               />
               <div>
                 <h1 className="text-xl font-bold text-slate-800">S2U ENTERPRISES</h1>
-                <p className="text-xs text-slate-600">Medical Infrastructure Experts</p>
+                <p className="text-xs text-slate-600">Leading Service Provider</p>
               </div>
             </Link>
 

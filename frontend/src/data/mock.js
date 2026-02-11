@@ -15,10 +15,10 @@ export const companyInfo = {
 export const services = [
   {
     id: 1,
-    title: "Medical Infrastructure",
+    title: "Diagnostic / Examine Room",
     icon: "Hospital",
     description: "Specialized infrastructure solutions for medical facilities including MRI rooms, CT scan rooms, and CathLabs with turnkey project management.",
-    features: ["MRI Room Setup", "CT Scan Infrastructure", "CathLab Projects", "Turnkey Solutions"],
+    features: ["MRI Room Setup & MRI Machine Installation", "CT Scan Room Setup & Machine Installation", "CathLab Projects & Machine Installation", "PET CT Room Setup & Machine Installation","Turnkey Solutions"],
     image: "https://images.unsplash.com/photo-1717096945404-e6f12be85849"
   },
   {
@@ -34,7 +34,7 @@ export const services = [
     title: "HVAC Systems",
     icon: "Wind",
     description: "Advanced air-conditioning solutions for domestic and industrial applications ensuring optimal climate control.",
-    features: ["Industrial HVAC", "Domestic AC Systems", "Ventilation Solutions", "Climate Control"],
+    features: ["Industrial HVAC", "Domestic AC Systems", "Ventilation Solutions"],
     image: "https://images.unsplash.com/photo-1667983453881-4992fe86ab1b"
   },
   {
@@ -50,7 +50,7 @@ export const services = [
     title: "Interior Design",
     icon: "Paintbrush",
     description: "Professional interior design and execution services tailored for medical and commercial facilities.",
-    features: ["Space Planning", "Medical Interiors", "Commercial Design", "Complete Execution"],
+    features: ["Space Planning", "Diagnostic Room Interiors", "Commercial Design", "Complete Execution"],
     image: "https://images.unsplash.com/photo-1535732759880-bbd5c7265e3f"
   },
   {
@@ -68,10 +68,10 @@ export const projects = [
     id: 1,
     title: "AIIMS Delhi - CT Room & CathLab",
     client: "AIIMS Delhi",
-    category: "Medical Infrastructure",
+    category: "Medical Service ",
     description: "Complete turnkey project for CT Room and CathLab installation with advanced infrastructure setup.",
     image: "https://images.pexels.com/photos/7088490/pexels-photo-7088490.jpeg",
-    year: "2024",
+    year: "2019",
     scope: ["CT Room Turnkey", "CathLab Installation", "Electrical Setup", "HVAC Integration"]
   },
   {
@@ -88,40 +88,50 @@ export const projects = [
     id: 3,
     title: "Numed Super Specialty Hospital",
     client: "Numed Hospital",
-    category: "Medical Infrastructure",
+    category: "Medical Service",
     description: "MRI Room interior work with specialized shielding and infrastructure requirements.",
-    image: "https://images.unsplash.com/photo-1583072321322-e19e23de48a7",
-    year: "2024",
+    image: "/images/Numed3.jpg.jpeg",
+    year: "2025",
     scope: ["MRI Room Interior", "RF Shielding", "HVAC Setup", "Electrical Infrastructure"]
   },
   {
     id: 4,
     title: "UCDC Guwahati - MRI & CT Room",
     client: "UCDC Guwahati",
-    category: "Medical Infrastructure",
+    category: "Medical Service",
     description: "Complete interior work for MRI and CT scan rooms with turnkey solutions.",
-    image: "https://images.unsplash.com/photo-1516549655169-df83a0774514",
-    year: "2023",
+    image: "/images/UCDC.jpg.jpeg",
+    year: "Live",
     scope: ["MRI Interior", "CT Room Setup", "Infrastructure Work", "Equipment Installation"]
   },
   {
     id: 5,
     title: "Neo Hospital Noida",
     client: "Neo Hospital",
-    category: "Medical Infrastructure",
+    category: "Medical Service",
     description: "CT Room interior work with advanced climate control and electrical systems.",
     image: "https://images.pexels.com/photos/13176358/pexels-photo-13176358.jpeg",
-    year: "2023",
+    year: "2025",
     scope: ["CT Room Interior", "Climate Control", "Electrical Work", "Quality Finishing"]
   },
   {
     id: 6,
-    title: "Lady Hardinge Medical College",
-    client: "Lady Hardinge Medical College",
-    category: "Turnkey Projects",
+    title: "Krsnaa Diagnostic",
+    client: "Krsnaa Diagnostic",
+    category: "Interior Project",
     description: "Complete turnkey project for medical facility upgrades and infrastructure enhancement.",
-    image: "https://images.unsplash.com/photo-1769147555720-71fc71bfc216",
-    year: "2023",
+    image: "/images/Krsnaa.jpg.jpeg",
+    year: "Live",
+    scope: ["Infrastructure Upgrade", "Electrical Systems", "HVAC Installation", "Project Completion"]
+  },
+  {
+    id: 6,
+    title: "Karkinos",
+    client: "Karkinos",
+    category: "Interior Project",
+    description: "Complete turnkey project for medical facility upgrades and infrastructure enhancement.",
+    image: "/images/Karkinos.jpg.jpeg",
+    year: "2026",
     scope: ["Infrastructure Upgrade", "Electrical Systems", "HVAC Installation", "Project Completion"]
   }
 ];
@@ -166,7 +176,7 @@ export const stats = [
 export const whyChooseUs = [
   {
     title: "Expert Team",
-    description: "Experienced professionals with extensive expertise in medical infrastructure and technical services.",
+    description: "Experienced professionals with extensive expertise in Mechanical Installation Services / technical services.",
     icon: "Users"
   },
   {
